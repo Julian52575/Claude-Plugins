@@ -1,19 +1,27 @@
 {
   "name": "julian52575",
-  "owner": { "name": "Julian52575" },
+  "owner": {
+    "name": "Julian52575"
+  },
   "metadata": {
     "description": "Julian52575's Claude Code plugins."
   },
   "plugins": [
     {
       "name": "kokoro-speak",
-      "source": { "source": "github", "repo": "Julian52575/Claude-Speak" },
+      "source": {
+        "source": "github",
+        "repo": "Julian52575/Claude-Speak"
+      },
       "description": "Claude reads its replies aloud with Kokoro TTS: only the parts it wraps in <speak> tags."
     },
     {
-      "name": "chitchat-persona",
-      "source": { "source": "github", "repo": "Julian52575/Claude-Persona" },
-      "description": "Chit-chat mode you toggle mid-conversation with /chitchat, and a persona builder that installs personas as output styles."
+      "name": "claude-persona",
+      "source": {
+        "source": "github",
+        "repo": "Julian52575/Claude-Persona"
+      },
+      "description": "Persona builder that installs personas as Claude Code output styles, with /persona to create, apply and remove them."
     }
   ]
 }
